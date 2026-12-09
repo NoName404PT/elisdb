@@ -2,4 +2,4 @@
 # Runtime deps are pinned in requirements.txt; pytest/httpx2 are test-only.
 -r requirements.txt
 pytest==9.2.0
-httpx2==2.16.2
+httpx2==2.18.0
